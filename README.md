@@ -460,9 +460,13 @@ docs/           design documents and generated EVALUATION_REPORT.md
 ## 🧰 Tech stack
 
 **Language and data:** Python · Pydantic v2 · NetworkX
+
 **Services:** FastAPI · Uvicorn · Gradio
+
 **AI:** NVIDIA API (GLM Flash) with a deterministic scripted stand-in
+
 **Quality and delivery:** pytest · Ruff · Docker · GitHub Actions
+
 **Cloud:** AWS EC2
 
 ---
